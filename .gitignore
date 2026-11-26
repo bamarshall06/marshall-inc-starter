@@ -1,0 +1,14 @@
+# What you RECEIVED stays out of git: documents and intake hold the files themselves.
+floors/*/documents/*
+floors/*/intake/*
+!floors/*/documents/.gitkeep
+!floors/*/intake/.gitkeep
+
+# Secrets never go in the repo.
+.env
+*.pem
+*.key
+*credentials*
+
+__pycache__/
+.DS_Store

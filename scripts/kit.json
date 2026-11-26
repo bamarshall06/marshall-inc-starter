@@ -1,0 +1,11 @@
+{
+  "floor_parts": ["CLAUDE.md", "brain/README.md", "documents", "intake", "messages", "messages/archive"],
+  "placeholder": "[FILL IN",
+  "hq_files": ["CLAUDE.md", "docs/sop-local.md", "docs/standards/sop.md"],
+  "standards_source": "https://raw.githubusercontent.com/bamarshall06/marshall-inc-standards/main/standards/",
+  "standards": [
+    "sop.md", "organization-standard.md", "github-standard.md", "brain-standard.md",
+    "doe-framework.md", "hall-standard.md", "communication-standard.md",
+    "security-standard.md", "deploy-standard.md", "software-factory.md"
+  ]
+}
